@@ -1,7 +1,82 @@
-2026-11-02 17:26:46 Window: blocks 18944482 to 26309020, 147 weeks; supply 562,349.8 -> 308,005.1 rETH
-2026-11-02 17:27:02 All weeks cached; 36 of 56 endpoints answered (used for balances and names)
-2026-11-02 17:27:03 Weeks from cache: 147; to fetch: 0 with 0 sources
-2026-11-02 17:27:03 Transfers in window: 710,063
-2026-11-02 17:27:08 Archive sources for balances: eth.drpc.org, rpc.mevblocker.io, eth-mainnet.public.blastapi.io
-2026-11-02 17:29:52 Blockscout address lookups failing; names will come from labels.csv only
-2026-11-02 17:30:41 Report month 2026-10: 5 weeks, supply change -8,230.2 rETH, 7 addresses moved 1,000+ rETH
+2026-12-03 09:27:07 Window: blocks 18944482 to 26509993, 151 weeks; supply 562,349.8 -> 301,538.5 rETH
+2026-12-03 09:27:58 Sources: 59 tried, 36 answered, 12 serve logs: eth-mainnet.nodereal.io/v1/... (50,000), mainnet.gateway.tenderly.co (50,000), gateway.tenderly.co/public/mainnet (50,000), eth.blockscout.com (50,000), rpc.nodeflare.app/eth/public (50,000), rpc.mevblocker.io (10,000), xrpc.cl/eth (10,000), ethereum.public.blockpi.network/v1/rpc/public (2,000), ethereum-json-rpc.stakely.io (2,000), mainnet.rpc.sentio.xyz (200), rpc.flashbots.net (200), eth.blocktailor.com (200)
+2026-12-03 09:27:58   not used: eth.drpc.org: RuntimeError: HTTP 400: {"id":2,"jsonrpc":"2.0","error":{"message":"ranges over 100 blocks are not supported on free plan","code":35}}
+2026-12-03 09:27:58   not used: ethereum-rpc.publicnode.com: RuntimeError: HTTP 403: {"jsonrpc":"2.0","error":{"code":-32602,"message":"Archive requests require a personal token. Get one at: https://ww
+2026-12-03 09:27:58   not used: eth.llamarpc.com: RuntimeError: HTTP 525: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->
+<!--[if IE 7]>    <html c
+2026-12-03 09:27:58   not used: public.1rpc.io/eth: RuntimeError: {'code': -32602, 'message': 'eth_getLogs is limited to 0 - 50 blocks range'}
+2026-12-03 09:27:58   not used: eth.rpc.blxrbdn.com: RuntimeError: {'code': -32000, 'message': 'method not available'}
+2026-12-03 09:27:58   not used: virginia.rpc.blxrbdn.com: RuntimeError: {'code': -32000, 'message': 'method not available'}
+2026-12-03 09:27:58   not used: uk.rpc.blxrbdn.com: RuntimeError: {'code': -32000, 'message': 'method not available'}
+2026-12-03 09:27:58   not used: singapore.rpc.blxrbdn.com: RuntimeError: {'code': -32000, 'message': 'method not available'}
+2026-12-03 09:27:58   not used: cloudflare-eth.com: RuntimeError: {'code': -32603, 'message': 'Internal error'}
+2026-12-03 09:27:58   not used: eth-mainnet.public.blastapi.io: RuntimeError: HTTP 400: {"jsonrpc":"2.0","id":2,"error":{"code":-32600,"message":"You can make eth_getLogs requests with up to a 10 block ra
+2026-12-03 09:27:58   not used: ethereum-public.nodies.app: RuntimeError: {'code': -32001, 'message': 'Block range too large: maximum allowed is 50 blocks on your current plan. Upgrade your subscripti
+2026-12-03 09:27:58   not used: eth-mainnet.g.alchemy.com/v2/demo: RateLimited: HTTP 429
+2026-12-03 09:27:58   not used: rpc.eth.gateway.fm: RuntimeError: HTTP 402: {"error":{"code":-32002,"message":"This endpoint is no longer available. Contact sales@gateway.fm for Ethereum RPC a
+2026-12-03 09:27:58   not used: eth.meowrpc.com: RateLimited: HTTP 429
+2026-12-03 09:27:58   not used: api.zan.top/eth-mainnet: RuntimeError: Method "eth_getLogs" is not available for unregistered accounts. Please visit https://zan.top/ and register to unlock more.
+2026-12-03 09:27:58   not used: eth.merkle.io: RateLimited: HTTP 429
+2026-12-03 09:27:58   not used: rpc.polysplit.cloud/v1/chain/1: JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2026-12-03 09:27:58   not used: ethereum-mainnet.gateway.tatum.io: RuntimeError: {'code': -16412, 'message': 'Requested range is over limit of 100'}
+2026-12-03 09:27:58   not used: public-eth.nownodes.io: ReadTimeout: HTTPSConnectionPool(host='public-eth.nownodes.io', port=443): Read timed out. (read timeout=30)
+2026-12-03 09:27:58   not used: eth.blockrazor.xyz: RuntimeError: {'code': 4444, 'message': 'pruned history unavailable'}
+2026-12-03 09:27:58   not used: 0xrpc.io/eth: ConnectionError: HTTPSConnectionPool(host='0xrpc.io', port=443): Max retries exceeded with url: /eth (Caused by NameResolutionError("HTTPSCo
+2026-12-03 09:27:58   not used: eth.api.onfinality.io/public: RateLimited: HTTP 429
+2026-12-03 09:27:58   not used: eth.api.pocket.network: ReadTimeout: HTTPSConnectionPool(host='eth.api.pocket.network', port=443): Read timed out. (read timeout=15)
+2026-12-03 09:27:58   not used: rpc.fullsend.to: RuntimeError: {'code': -32603, 'message': 'block not found for eth_getLogs, requested toBlock 18944681 is not yet available on the node (lat
+2026-12-03 09:27:58   not used: rpc.swiftnodes.io/rpc/eth: RuntimeError: HTTP 403: {"jsonrpc":"2.0","id":2,"error":{"code":-32001,"message":"eth_getLogs requires an API key. Get a free key at https:/
+2026-12-03 09:27:58   not used: rpc-eth.blockmachine.io: RuntimeError: {'code': -32002, 'message': 'keyless requests are served for the most recent 10000 blocks only; block 18944482 is older than t
+2026-12-03 09:27:58   not used: mainnet.eth.cloud.ava.do: ConnectTimeout: HTTPSConnectionPool(host='mainnet.eth.cloud.ava.do', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutEr
+2026-12-03 09:27:58   not used: ethereumnodelight.app.runonflux.io: RuntimeError: HTTP 503: <html>
+    <head>
+        <title>Error 503 FDM-USA-1-1</title>
+        <link rel="shortcut icon" type="image/x-icon"
+2026-12-03 09:27:58   not used: rpc.hostdefi.com/api/rpc/ethereum: RuntimeError: HTTP 403: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->
+<!--[if IE 7]>    <html c
+2026-12-03 09:27:58   not used: lb.routeme.sh/rpc/evm/1: RateLimited: HTTP 429
+2026-12-03 09:27:58   not used: yolo-intensive-paper.discover.quiknode.pro/...: ConnectionError: HTTPSConnectionPool(host='yolo-intensive-paper.discover.quiknode.pro', port=443): Max retries exceeded with url: /45cad3065
+2026-12-03 09:27:58   not used: api.mycryptoapi.com/eth: RuntimeError: HTTP 403: {"message":"Forbidden"}
+2026-12-03 09:27:58   not used: mainnet-nethermind.blockscout.com: RuntimeError: HTTP 404: default backend - 404
+2026-12-03 09:27:58   not used: nodes.mewapi.io/rpc/eth: RuntimeError: HTTP 403: <!DOCTYPE html>
+<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->
+<!--[if IE 7]>    <html c
+2026-12-03 09:27:58   not used: main-rpc.linkpool.io: ConnectionError: HTTPSConnectionPool(host='main-rpc.linkpool.io', port=443): Max retries exceeded with url: / (Caused by NameResolutionError
+2026-12-03 09:27:58   not used: eth-mainnet.rpcfast.com: RuntimeError: HTTP 401: {"jsonrpc": "2.0", "id": 0, "error": {"code": -32000, "message": "Provided API key is invalid"}}
+2026-12-03 09:27:58   not used: rpc.chain49.com/ethereum: ReadTimeout: HTTPSConnectionPool(host='rpc.chain49.com', port=443): Read timed out. (read timeout=15)
+2026-12-03 09:27:58   not used: services.tokenview.io/vipapi/nodeservice/eth: RateLimited: HTTP 429
+2026-12-03 09:27:58   not used: eth.blockrazor.xyz/fullprivacy: RuntimeError: {'code': 4444, 'message': 'pruned history unavailable'}
+2026-12-03 09:27:58   not used: eth.blockrazor.xyz/maxbackrun: RuntimeError: {'code': 4444, 'message': 'pruned history unavailable'}
+2026-12-03 09:27:58   not used: rpc.owlracle.info/eth/...: RuntimeError: HTTP 401: {"error":true,"code":401,"message":"Origin mismatch"}
+2026-12-03 09:27:58   not used: api-ethereum-mainnet-reth.n.dwellir.com/...: RateLimited: HTTP 429
+2026-12-03 09:27:58   not used: rpc.driftguard.live/eth: RuntimeError: HTTP 403: {"jsonrpc":"2.0","error":{"code":-32600,"message":"Heavy indexing, filter, debug, and trace methods disabled on publ
+2026-12-03 09:27:58   not used: ethereum-mainnet.rpc.thyme.sh/public: RuntimeError: HTTP 403: {"id":2,"error":{"message":"Historical queries outside the latest 128 blocks require an API key from https://gate.th
+2026-12-03 09:27:58   not used: ethras.org/public/ethereum: RuntimeError: HTTP 400: {"jsonrpc":"2.0","id":2,"error":{"code":-32601,"message":"Method not supported"}}
+2026-12-03 09:27:58 Weeks from cache: 0; to fetch: 151 with 12 sources
+2026-12-03 09:28:01   10/151 weeks fetched (last: gateway.tenderly.co/public/mainnet, 3,193 transfers, 1s)
+2026-12-03 09:28:03   20/151 weeks fetched (last: mainnet.gateway.tenderly.co, 2,676 transfers, 1s)
+2026-12-03 09:28:06   30/151 weeks fetched (last: mainnet.gateway.tenderly.co, 2,104 transfers, 1s)
+2026-12-03 09:28:08   40/151 weeks fetched (last: mainnet.gateway.tenderly.co, 2,525 transfers, 1s)
+2026-12-03 09:28:11   50/151 weeks fetched (last: eth-mainnet.nodereal.io/v1/..., 2,038 transfers, 2s)
+2026-12-03 09:28:14   60/151 weeks fetched (last: mainnet.gateway.tenderly.co, 2,884 transfers, 0s)
+2026-12-03 09:28:16   70/151 weeks fetched (last: ethereum.public.blockpi.network/v1/rpc/public, 2,683 transfers, 18s)
+2026-12-03 09:28:20   80/151 weeks fetched (last: mainnet.gateway.tenderly.co, 8,597 transfers, 1s)
+2026-12-03 09:28:23   90/151 weeks fetched (last: mainnet.gateway.tenderly.co, 11,033 transfers, 1s)
+2026-12-03 09:28:25   100/151 weeks fetched (last: gateway.tenderly.co/public/mainnet, 6,407 transfers, 1s)
+2026-12-03 09:28:28   110/151 weeks fetched (last: gateway.tenderly.co/public/mainnet, 2,659 transfers, 1s)
+2026-12-03 09:28:31   120/151 weeks fetched (last: mainnet.gateway.tenderly.co, 2,796 transfers, 0s)
+2026-12-03 09:28:34   130/151 weeks fetched (last: eth-mainnet.nodereal.io/v1/..., 18,565 transfers, 7s)
+2026-12-03 09:28:37   140/151 weeks fetched (last: eth-mainnet.nodereal.io/v1/..., 6,800 transfers, 3s)
+2026-12-03 09:28:49 rpc.nodeflare.app/eth/public: week 139 (blocks 25857183-25907400): RuntimeError: HTTP 403: {"error":"method_not_supported","message":"eth_getLogs needs a key or payment. Your 17 free heavy calls/day (no key) are
+2026-12-03 09:30:36 rpc.flashbots.net: week 11 (blocks 19443769-19493591): RuntimeError: {'code': 4444, 'message': 'pruned history unavailable'}
+2026-12-03 09:30:53 rpc.nodeflare.app/eth/public: week 11 (blocks 19443769-19493591): RuntimeError: HTTP 403: {"error":"method_not_supported","message":"eth_getLogs needs a key or payment. Your 17 free heavy calls/day (no key) are
+2026-12-03 09:32:22 eth.blockscout.com: week 69 (blocks 22349482-22399544): RateLimited: HTTP 429
+2026-12-03 09:32:50   150/151 weeks fetched (last: mainnet.rpc.sentio.xyz, 3,902 transfers, 28s)
+2026-12-03 09:42:04 ethereum-json-rpc.stakely.io: week 9 (blocks 19343773-19393822): RuntimeError: {'code': -32000, 'message': 'method not available'}
+2026-12-03 09:42:51   151/151 weeks fetched (last: gateway.tenderly.co/public/mainnet, 2,011 transfers, 47s)
+2026-12-03 09:42:51 Transfers in window: 724,562
+2026-12-03 09:43:32 Archive sources for balances: gateway.tenderly.co/public/mainnet, eth.blocktailor.com, rpc.swiftnodes.io/rpc/eth
+2026-12-03 09:52:43 Blockscout address lookups failing; names will come from labels.csv only
+2026-12-03 10:05:16 Report month 2026-11: 4 weeks, supply change -6,466.6 rETH, 3 addresses moved 1,000+ rETH
